@@ -3,7 +3,7 @@
   <h1>Juster Ureta</h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=480&height=28&lines=+;Data+Science+Specialization;Building+with+Python%2C+R+%26+JavaScript" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" alt="Computer Science Student · Data Science Specialization" />
   </picture>
   <p>
