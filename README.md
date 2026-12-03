@@ -38,19 +38,14 @@
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Strixyl&theme=transparent" width="285" alt="Top Languages by Repo" />
     </picture>
   </p>
-  <p>
+    <p>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-mocha&hide_border=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-latte&hide_border=true" />
-      <img src="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-mocha&hide_border=true" width="460" alt="GitHub Streak" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=1e1e2e&color=a6adc8&line=cba6f7&point=f5c2e7&area=true&area_color=cba6f7&hide_border=true&hide_title=true&radius=14" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=eff1f5&color=6c6f85&line=8839ef&point=ea76cb&area=true&area_color=8839ef&hide_border=true&hide_title=true&radius=14" />
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=1e1e2e&color=a6adc8&line=cba6f7&point=f5c2e7&area=true&area_color=cba6f7&hide_border=true&hide_title=true&radius=14" width="580" alt="GitHub Activity Graph" />
     </picture>
   </p>
-  <details>
-    <summary><sub>3D Commit Calendar</sub></summary>
-    <br />
-    <img src="metrics.isocalendar.svg" width="520" alt="Isometric commit calendar" />
-  </details>
-</div>
+</div> 
 
 <br />
 
