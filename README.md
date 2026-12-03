@@ -2,9 +2,9 @@
   <img src="https://media.tenor.com/94j7d6r8kNUAAAAj/scuba.gif" width="90" alt="Juster Ureta" />
   <h1>Juster Ureta</h1>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" alt="Computer Science Student · Data Science Specialization" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=520&height=28&lines=Transitioning+Data+Science+Specialist;Building+Pipelines+with+Python;JavaScript+%26+Tailwind+on+the+Frontend" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=520&height=28&lines=Transitioning+Data+Science+Specialist;Building+Pipelines+with+Python;JavaScript+%26+Tailwind+on+the+Frontend" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=520&height=28&lines=Transitioning+Data+Science+Specialist;Building+Pipelines+with+Python;JavaScript+%26+Tailwind+on+the+Frontend" alt="Transitioning Data Science Specialist · Building Pipelines with Python · JavaScript & Tailwind on the Frontend" />
   </picture>
   <p>
     <a href="https://juster-portfolio.vercel.app/"><img src="https://img.shields.io/badge/%20-Portfolio-cba6f7?style=for-the-badge&logo=vercel&logoColor=cdd6f4&labelColor=1e1e2e" height="38" alt="Portfolio" /></a>
