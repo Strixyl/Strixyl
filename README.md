@@ -3,7 +3,7 @@
   <h1>Juster Ureta</h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=480&height=28&lines=+;Data+Science+Specialization;Building+with+Python%2C+R+%26+JavaScript" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=8839EF&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" />
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" alt="Computer Science Student · Data Science Specialization" />
   </picture>
   <p>
@@ -38,14 +38,21 @@
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Strixyl&theme=transparent" width="285" alt="Top Languages by Repo" />
     </picture>
   </p>
-    <p>
+  <p>
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=1e1e2e&color=a6adc8&line=cba6f7&point=f5c2e7&area=true&area_color=cba6f7&hide_border=true&hide_title=true&radius=14" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=eff1f5&color=6c6f85&line=8839ef&point=ea76cb&area=true&area_color=8839ef&hide_border=true&hide_title=true&radius=14" />
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Strixyl&bg_color=1e1e2e&color=a6adc8&line=cba6f7&point=f5c2e7&area=true&area_color=cba6f7&hide_border=true&hide_title=true&radius=14" width="580" alt="GitHub Activity Graph" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-mocha&hide_border=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-latte&hide_border=true" />
+      <img src="https://streak-stats.demolab.com?user=Strixyl&theme=catppuccin-mocha&hide_border=true" width="460" alt="GitHub Streak" />
     </picture>
   </p>
-</div> 
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Strixyl/Strixyl/output/github-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Strixyl/Strixyl/output/github-snake-light.svg" />
+      <img src="https://raw.githubusercontent.com/Strixyl/Strixyl/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+    </picture>
+  </p>
+</div>
 
 <br />
 
