@@ -18,7 +18,7 @@ jobs:
       - name: Generate Catppuccin Snake SVGs
         uses: Platane/snk@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: ${{ github.Strixyl }}
           outputs: |
             dist/github-snake-dark.svg?color_snake=#f5e0dc&color_dots=#1e1e2e,#45475a,#89b4fa,#cba6f7,#f5c2e7
             dist/github-snake-light.svg?color_snake=#dd7878&color_dots=#e6e9ef,#bcc0cc,#7287fd,#8839ef,#ea76cb
