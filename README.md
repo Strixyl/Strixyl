@@ -7,25 +7,18 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=CBA6F7&center=true&vCenter=true&width=480&height=28&lines=Computer+Science+Student;Data+Science+Specialization;Building+with+Python%2C+R+%26+TypeScript" alt="Computer Science Student · Data Science Specialization" />
   </picture>
   <p>
-    <a href="https://juster-portfolio.vercel.app/"><img src="https://img.shields.io/badge/web-Portfolio-1e1e2e?style=flat-square&labelColor=cba6f7" alt="Portfolio" /></a>
-    &nbsp;
-    <a href="https://www.linkedin.com/in/juster-ureta/"><img src="https://img.shields.io/badge/in-LinkedIn-1e1e2e?style=flat-square&labelColor=89b4fa" alt="LinkedIn" /></a>
-    &nbsp;
-    <a href="mailto:uretajuster@gmail.com"><img src="https://img.shields.io/badge/mail-Email-1e1e2e?style=flat-square&labelColor=f5c2e7" alt="Email" /></a>
+    <a href="https://juster-portfolio.vercel.app/"><img src="https://img.shields.io/badge/%20-Portfolio-cba6f7?style=for-the-badge&logo=vercel&logoColor=cdd6f4&labelColor=1e1e2e" height="38" alt="Portfolio" /></a>
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/juster-ureta/"><img src="https://custom-icon-badges.demolab.com/badge/%20-LinkedIn-89b4fa?style=for-the-badge&logo=linkedin-white&logoColor=cdd6f4&labelColor=1e1e2e" height="38" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;
+    <a href="mailto:uretajuster@gmail.com"><img src="https://img.shields.io/badge/%20-Gmail-f5c2e7?style=for-the-badge&logo=gmail&logoColor=cdd6f4&labelColor=1e1e2e" height="38" alt="Gmail" /></a>
   </p>
 </div>
 
 <br />
 
 <div align="center">
-  <h3>Tech Stack</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,r,ts,git,figma,html,css&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,r,ts,git,figma,html,css&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,r,ts,git,figma,html,css&theme=dark" width="340" alt="Python, R, TypeScript, Git, Figma, HTML, CSS" />
-  </picture>
-  <br />
-  <sub>Python &nbsp;·&nbsp; R &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Git &nbsp;·&nbsp; Figma &nbsp;·&nbsp; HTML &nbsp;·&nbsp; CSS</sub>
+  <img src="stack.svg" width="100%" alt="Core Stack & Ecosystem" />
 </div>
 
 <br />
